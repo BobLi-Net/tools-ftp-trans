@@ -1,0 +1,64 @@
+## .NET Core / .NET Standard
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.runtimeconfig.json
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Downloads
+Downloads/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Mac
+.DS_Store
+
+## User-specific files
+appsettings.Development.json
+appsettings.Production.json
+
+
+## Logs
+logs/
+*.log
+
+## SQLite databases
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+ftptrans.db
+
+## Environment / secrets
+.env
+.env.*
+
+## Test outputs
+TestResults/
+coverage/
+
+appsettings.json
+appsettings.*.json
